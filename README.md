@@ -1,7 +1,7 @@
 
 Togalu-Gombe: A Digital Shadow-Theater Companion
 
-Project ID: 39 | ISE Department, VKIT**
+Project ID: 39 | CSE Department, CIT**
 
 Togalu-Gombe is an Android-based cultural preservation tool designed to bridge the generation gap in traditional Karnataka leather puppetry. By providing real-time "Live Assist" and interactive metadata, the app ensures that the ancient stories of the *Ramayana* and *Mahabharata* remain accessible to the digital generation.
 
