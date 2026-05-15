@@ -46,28 +46,18 @@ Deploy to a physical device or emulator (API 24+ recommended).
 
 ---
 
-## ## 👤 Student Information
+ 👤 Student Information
 
 * **Name:** SHAMANTHRAJ UMESH NAIK
 * **USN:** 1CD22CS142
-* **Department:** Information Science and Engineering
-* **College:** VKIT
+* **Department:** Computer Science and Engineering
+* **College:** Cambridge institute of Technology
 
 ---
 
-## ## 📝 License
+📝 License
 
 This project is developed as part of the **ISE Major Project Phase - II**. All rights reserved regarding the media content and traditional art representations.
 
 ---
 
-### **How to add this to GitHub:**
-
-1. On your GitHub repository page, click **Add file** > **Create new file**.
-2. Name it exactly `README.md`.
-3. Paste the text above into the box.
-4. Click **Commit changes**.
-
-**Pro Tip:** If you have the link to your YouTube channel "Impeccable Rise," you can add a section called **"Development Journey"** and link to a video showing the app in action. It shows your professors that you are a creator as well as an engineer!
-
-Do you have any screenshots ready to add, or should we just stick with the text for now?
